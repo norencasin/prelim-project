@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Our Team | The Four Spice</title>
+     <style>
+         * {
+             margin: 0;
+             padding: 0;
+             box-sizing: border-box;
+             font-family: 'Segoe UI', 'Roboto', sans-serif;
+         }
+         body {
+             background-color: #f8f0e6;
+             color: #4b2e1b; 
+             line-height: 1.7;
+             padding: 60px 20px;
+         }
+         .container {
+             max-width: 1100px;
+             margin: 0 auto;
+         }
+         header {
+             text-align: center;
+             margin-bottom: 60px;
+             padding-bottom: 25px;
+             border-bottom: 1px solid #e0cdb8;
+         }
+         header h1 {
+             color: #5c3a21;
+             font-size: 2.8rem;
+             font-weight: 700;
+             margin-bottom: 10px;
+             letter-spacing: 1px;
+         }
+         header p {
+             color: #8b5a2b;
+             font-size: 1.3rem;
+             font-weight: 700;
+         }
+         .team-grid {
+             display: grid;
+             grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+             gap: 40px;
+         }
+         .team-card {
+             background-color: #ffffff;
+             border-radius: 12px;
+             box-shadow: 0 8px 20px rgba(139, 90, 43, 0.12);
+             overflow: hidden;
+             display: flex;
+             border: 1px solid #e0cdb8;
+             transition: transform 0.3s ease;
+         }
+         .team-card:hover {
+             transform: translateY(-5px);
+         }
+         .member-photo {
+             width: 240px;
+             height: auto;
+             object-fit: cover;
+             background-color: #f0e2d0;
+         }
+         .member-info {
+             padding: 32px;
+             flex: 1;
+         }
+         .member-info h2 {
+             color: #4b2e1b;
+             font-size: 1.6rem;
+             margin-bottom: 6px;
+             font-weight: 700;
+         }
+         .role {
+             display: block;
+             color: #8b5a2b;
+             font-size: 1.1rem;
+             font-weight: 600;
+             margin-bottom: 20px;
+             text-transform: uppercase;
+             letter-spacing: 0.5px;
+         }
+         .member-info h3 {
+             font-size: 0.95rem;
+             text-transform: uppercase;
+             color: #663d1f;
+             margin-bottom: 10px;
+             border-bottom: 1px solid #f0e2d0;
+             padding-bottom: 5px;
+             letter-spacing: 0.5px;
+         }
+         .member-info ul {
+             margin-left: 22px;
+             font-size: 1rem;
+             color: #4b2e1b;
+         }
+         .member-info li {
+             margin-bottom: 8px;
+             list-style-type: disc;
+         }
+         .back-link {
+             text-align: center;
+             margin-top: 70px;
+         }
+         .back-link a {
+             background-color: #8b5a2b;
+             color: #fff6eb;
+             padding: 14px 36px;
+             border-radius: 50px;
+             text-decoration: none;
+             font-weight: 600;
+             font-size: 1.05rem;
+             transition: all 0.3s ease;
+             border: 2px solid #d4b89a;
+         }
+         .back-link a:hover {
+             background-color: #6f4722;
+             box-shadow: 0 8px 18px rgba(139, 90, 43, 0.2);
+         }
+         @media (max-width: 950px) {
+             .team-card {
+                 flex-direction: column;
+             }
+             .member-photo {
+                 width: 100%;
+                 height: 300px;
+             }
+         }
+     </style>
+ </head>
+ <body>
+     <div class="container">
+         <header>
+             <h1>Our Team</h1>
+             <p>Team Portfolio</p>
+         </header>
+         <div class="team-grid">
+             <div class="team-card">
+                 <img src="nors.jpg" alt="Noren Casin" class="member-photo">
+                 <div class="member-info">
+                     <h2>Noren Casin</h2>
+                     <span class="role">UI/UX Designer</span>
+                     <h3>Core Responsibilities</h3>
+                     <ul>
+                         <li>Designing intuitive website layouts and user interfaces</li>
+                         <li>Defining visual identity: color palettes, typography, and iconography</li>
+                         <li>Ensuring design consistency and cohesive experience across all pages</li>
+                     </ul>
+                 </div>
+             </div>
+             <div class="team-card">
+                 <img src="say.jpg" alt="Say Chavez" class="member-photo">
+                 <div class="member-info">
+                     <h2>Say Chavez</h2>
+                     <span class="role">Frontend Developer</span>
+                     <h3>Core Responsibilities</h3>
+                     <ul>
+                         <li>Implementing website structure using HTML, CSS, and JavaScript</li>
+                         <li>Developing navigation systems, interactive elements, and responsive layouts</li>
+                         <li>Optimizing visual presentation and ensuring cross-device usability</li>
+                     </ul>
+                 </div>
+             </div>
+             <div class="team-card">
+                 <img src="jo.jpg" alt="Jonna Remondavia" class="member-photo">
+                 <div class="member-info">
+                     <h2>Jonna Remondavia</h2>
+                     <span class="role">Graphic & Content Designer</span>
+                     <h3>Core Responsibilities</h3>
+                     <ul>
+                         <li>Creating brand assets: logo, banners, and product visuals</li>
+                         <li>Producing high-quality graphics for digital presence</li>
+                         <li>Structuring and editing content: About Us, Mission, Vision, Products</li>
+                         <li>Reviewing overall branding and visual consistency</li>
+                     </ul>
+                 </div>
+             </div>
+             <div class="team-card">
+                 <img src="marry.jpg" alt="Marry Rose Dawat" class="member-photo">
+                 <div class="member-info">
+                     <h2>Marry Rose Dawat</h2>
+                     <span class="role">Backend Developer</span>
+                     <h3>Core Responsibilities</h3>
+                     <ul>
+                         <li>Architecting website structure for scalable backend integration</li>
+                         <li>Organizing file hierarchy and maintaining clean codebase</li>
+                         <li>Implementing and enhancing JavaScript functionality</li>
+                         <li>Managing version control and project repository organization</li>
+                     </ul>
+                 </div>
+             </div>
+         </div>
+         <div class="back-link">
+             <a href="homepage.html"> EXIT </a>
+         </div>
+     </div>
+ </body>
+ </html>
